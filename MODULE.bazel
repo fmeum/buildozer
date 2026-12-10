@@ -8,16 +8,16 @@ bazel_dep(name = "rules_shell", version = "0.3.0")
 buildozer_binary = use_extension("//:buildozer_binary.bzl", "buildozer_binary")
 buildozer_binary.buildozer(
     sha256 = {
-        "darwin-amd64": "e9809d8ca40da421e1b5420dd735f32d13a0b01ebadfb7f519d5b7f4316061b4",
-        "darwin-arm64": "9e5d300659253c9235c50f792b46cfc5148e62513a8056e916fa2ca738b904f2",
-        "linux-amd64": "3513b8b23619f5fb7ccad546e955af6e318475582ce7b6f2b47b634bd3b8dcbd",
-        "linux-arm64": "add0e7e45e10231746c6bb193e466361183dfe9d2df8f951b62c49a047508f30",
-        "windows-amd64": "025217f54dc8a9abdb7647d559a607c365a63fdc1e6beb44c3b4a54773596d0f",
-        "linux-s390x": "15a5df3b7ba87ec2605e319708189190da0d5ecf72b48d3e8277238af5a2cae0",
-        "windows-arm64": "3fd7e1b602adce139bfa733bc403b00201537b79c53930edbdaf449e5e879ae1",
-        "linux-riscv64": "c738733a6c2f2e163a1052b60a1f375a62b4092218716c5f3a09294d9a51fbac",
+        "darwin-amd64": "0b5b76e2482cae9210802f4b81f0ffcbc265872a46791bd4454e525710ed5ef2",
+        "darwin-arm64": "ee09954b64d60a7fc489fc03127e692f9024f8a6802496cc623c9e5a5a0f4a65",
+        "linux-amd64": "6416c0ef84c22bfc13c53ef4d3f26af3340cee0d3d34c6a1fa6837222f5e70c4",
+        "linux-arm64": "5b3d72a9056448a1de09fa5cd1c788eaaa5ff4287b26aee2604b5fb5665fd78b",
+        "windows-amd64": "cd3c8dbf3f9cec1ad8fd8883044a32641e9f5827982937b0b6a109fdae9ddada",
+        "linux-s390x": "a80546f11a54ec087595bb27292951be835510be3725ef985774053e84da99d6",
+        "windows-arm64": "45b7bde67ab5c960581b84b2ebc31e9a9894b397275625fa3f08cd4fbdff4b15",
+        "linux-riscv64": "4c0f5280aace956221d43a48937e00164df5e7fa644057eaff5531328224cbe8",
     },
-    version = "10.1.0",
+    version = "10.3.0",
 )
 use_repo(buildozer_binary, "buildozer_binary")
 
